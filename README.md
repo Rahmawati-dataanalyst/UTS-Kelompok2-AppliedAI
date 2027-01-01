@@ -1,8 +1,8 @@
 # 🤖 UTS Applied AI — Prediksi Pembatalan Booking Hotel & Konsumsi BBM Mobil
 
 Repository ini merupakan dokumentasi dan implementasi proyek **Ujian Tengah Semester (UTS)** mata kuliah **Applied AI** yang mencakup dua studi kasus Machine Learning:
-1. **Soal 1 (Kelompok 1):** Prediksi Pembatalan Booking Hotel & Segmentasi Tamu (`hotels.csv`)
-2. **Soal 9 (Kelompok 9):** Prediksi Konsumsi BBM Mobil (`Auto MPG`)
+1. **Soal 1 (Kelompok 2):** Prediksi Pembatalan Booking Hotel & Segmentasi Tamu (`hotels.csv`)
+2. **Soal 9 (Kelompok 2):** Prediksi Konsumsi BBM Mobil (`Auto MPG`)
 
 ---
 
@@ -10,15 +10,15 @@ Repository ini merupakan dokumentasi dan implementasi proyek **Ujian Tengah Seme
 
 | Kelompok | Soal / Proyek | Anggota | Program Studi | Institusi |
 | :--- | :--- | :--- | :--- | :--- |
-| **Kelompok 1** | Soal 1 — Pembatalan Booking Hotel | • Rizka Sugiarto<br>• Nabila Nurul Hag | S1 Sistem Informasi | STMIK Tazkia |
-| **Kelompok 9** | Soal 9 — Konsumsi BBM Mobil (Auto MPG) | • Rahmawati<br>• Amanda Wijayanti | S1 Sistem Informasi | STMIK Tazkia |
+| **Kelompok 2** | Soal 1 — Pembatalan Booking Hotel | • Rizka Sugiarto<br>• Nabila Nurul Hag | S1 Sistem Informasi | STMIK Tazkia |
+| **Kelompok 2** | Soal 9 — Konsumsi BBM Mobil (Auto MPG) | • Rahmawati<br>• Amanda Wijayanti | S1 Sistem Informasi | STMIK Tazkia |
 
 **Mata Kuliah:** Applied AI  
 **Evaluasi:** Ujian Tengah Semester (UTS)
 
 ---
 
-## 🏨 Proyek 1: Prediksi Pembatalan Booking Hotel (Kelompok 1)
+## 🏨 Proyek 1: Prediksi Pembatalan Booking Hotel (Soal 1)
 
 ### 📌 Latar Belakang & Kasus Bisnis
 Sebuah grup hotel sering mengalami kerugian finansial karena kamar yang sudah dipesan ternyata dibatalkan mendekati hari kedatangan. Manajemen membutuhkan sistem berbasis data untuk mengetahui pemesanan (*booking*) mana yang berisiko batal, sehingga tim reservasi dapat mengambil langkah preventif seperti meminta deposit atau melakukan konfirmasi ulang lebih awal.
@@ -54,7 +54,7 @@ Selain prediksi klasifikasi, proyek ini juga menerapkan **K-Means** untuk mengel
 
 ---
 
-## 🚗 Proyek 2: Prediksi Konsumsi BBM Mobil — Auto MPG (Kelompok 9)
+## 🚗 Proyek 2: Prediksi Konsumsi BBM Mobil — Auto MPG (Soal 9)
 
 ### 📌 Latar Belakang
 Dalam bisnis dealer mobil bekas, informasi konsumsi bahan bakar menjadi salah satu pertimbangan penting bagi calon pembeli. Namun, tidak semua data kendaraan memiliki informasi konsumsi BBM yang lengkap. Oleh karena itu, proyek ini bertujuan membangun model Machine Learning yang dapat memperkirakan konsumsi bahan bakar mobil berdasarkan karakteristik kendaraan, sehingga dapat membantu dealer dan calon pembeli membandingkan efisiensi operasional kendaraan.
